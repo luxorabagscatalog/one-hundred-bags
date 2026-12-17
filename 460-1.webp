@@ -1,0 +1,25 @@
+HTTP/2 200 
+server: GitHub.com
+content-type: image/webp
+x-origin-cache: HIT
+last-modified: Wed, 16 Dec 2026 13:09:34 GMT
+access-control-allow-origin: *
+strict-transport-security: max-age=31556952
+etag: "6b228d8e-74fe"
+expires: Wed, 16 Dec 2026 13:20:50 GMT
+cache-control: max-age=600
+x-proxy-cache: MISS
+x-github-request-id: 2ECA:136348:2CBE68:31413C:6B228DDA
+x-github-edge-region: iad
+accept-ranges: bytes
+age: 0
+date: Wed, 16 Dec 2026 13:10:50 GMT
+via: 1.1 varnish
+x-served-by: cache-iad-khef600056-IAD
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1797426650.082448,VS0,VE12
+vary: Accept-Encoding
+x-fastly-request-id: 326f7e510e698a7eddb8b53880ea8a9a2f4a54f8
+content-length: 29950
+
